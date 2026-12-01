@@ -70,12 +70,12 @@ int print_string(va_list args)
 }
 
 /**
- * select - select the correct way to put the character(s)
+ * select_format - select the correct way to put the character(s)
  * @args: The aditional arguments of _printf
  * @selector: The character selector after the %
- * Return: Nothing
+ * Return: the number of characters printed, or -1 if the selector is invalid
  */
-int select(va_list args, char selector)
+int select_format(va_list args, char selector)
 {
 	int i = 0;
 

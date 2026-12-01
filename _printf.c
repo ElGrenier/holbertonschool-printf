@@ -14,7 +14,7 @@ int gerer_conversion(va_list args, char caractere)
 {
 	if (caractere == '\0')
 		return (-1);
-	return (select(args, caractere));
+	return (select_format(args, caractere));
 }
 
 /**

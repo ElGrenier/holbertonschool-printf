@@ -17,7 +17,7 @@ typedef struct format
 
 int _putchar(char c);
 int _printf(const char *format, ...);
-int select(va_list args, char selector);
+int select_format(va_list args, char selector);
 int recursive_print(long number);
 int print_number(va_list args);
 int print_char(va_list args);
