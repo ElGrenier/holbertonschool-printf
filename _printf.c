@@ -43,9 +43,15 @@ int _printf(const char *format, ...)
 			resultat = gerer_conversion(args, format[indice + 1]);
 			if (resultat == -1)
 			{
-				va_end(args);
-				return (-1);
-			}
+				if (format[indice + 1] == '\0')
+				{
+					va_end(args);
+					return (-1);
+				}
+				_putchar('%');
+				_putchar(format[indice + 1]);
+				resultat = 2;
+            }
 			compteur += resultat;
 			indice++;
 		}
